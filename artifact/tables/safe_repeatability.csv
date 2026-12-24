@@ -1,0 +1,6 @@
+model,status,states_median,states_min,states_max,rules_median,runtime_s_median,state_bits,repeats
+nsl_safe,pass,5062808,4887552,5271401,5088243,0.45,192,3
+nssk_safe,pass,36,36,36,35,0.1,240,3
+yahalom_safe,pass,36,36,36,35,0.1,240,3
+otway_rees_safe,pass,36,36,36,35,0.1,240,3
+woolam_safe,pass,36,36,36,35,0.1,240,3

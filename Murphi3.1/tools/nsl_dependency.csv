@@ -1,0 +1,18 @@
+Variable,initiator starts protocol with responder (step 3),initiator starts protocol with intruder (step 3),initiator reacts to message (steps 6/7),responder reacts to initiator nonce (steps 3/6),responder reacts to own nonce (step 7),intruder intercepts,intruder replays recorded message to initiator,intruder replays recorded message to responder,inv:responder correctly authenticated,inv:initiator only commits with responder path
+init_state,1,1,1,0,0,0,0,0,1,1
+init_responder,1,1,1,0,0,0,0,0,1,0
+resp_state,0,0,0,1,1,0,0,0,1,1
+resp_initiator,0,0,0,1,0,0,0,0,1,1
+intr_known_nonce,0,0,0,0,0,1,0,0,0,0
+intr_has_record,0,0,0,0,0,1,1,1,0,0
+intr_record,0,0,0,0,0,1,1,1,0,0
+net.valid,1,1,1,1,1,1,1,1,0,0
+net.source,1,1,1,1,1,1,1,1,0,0
+net.dest,1,1,1,1,1,0,1,1,0,0
+net.key,1,1,1,1,1,1,0,0,0,0
+net.mType,1,1,1,1,1,1,0,0,0,0
+net.nonce1,1,1,1,1,1,1,0,0,0,0
+net.nonce2,1,1,1,1,0,1,0,0,0,0
+net.address,0,0,1,1,0,0,0,0,0,0
+red_ctx_c,0,0,0,0,0,0,0,0,0,0
+red_ctx_d,0,0,0,0,0,0,0,0,0,0

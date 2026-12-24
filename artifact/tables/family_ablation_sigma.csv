@@ -1,0 +1,7 @@
+family,sigma_decimals,status,invariant,states,rules,runtime_s,state_bits
+yahalom,2,fail,responder authenticated initiator,1404,1403,0.1,320
+yahalom,4,fail,responder authenticated initiator,1404,1403,0.1,320
+otway_rees,2,fail,responder authenticated initiator,1404,1403,0.1,320
+otway_rees,4,fail,responder authenticated initiator,1404,1403,0.1,320
+woolam,2,fail,responder authenticated initiator,1404,1403,0.1,320
+woolam,4,fail,responder authenticated initiator,1404,1403,0.1,320

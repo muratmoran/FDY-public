@@ -1,0 +1,16 @@
+family,levels,sigma_decimals,status,invariant,states,rules,runtime_s,state_bits
+yahalom,21,2,fail,responder authenticated initiator,1404,1403,0.1,320
+yahalom,51,2,fail,responder authenticated initiator,1404,1403,0.1,320
+yahalom,101,2,fail,responder authenticated initiator,1404,1403,0.1,320
+yahalom,200,2,fail,responder authenticated initiator,1404,1403,0.1,320
+yahalom,255,2,fail,responder authenticated initiator,1404,1403,0.1,320
+otway_rees,21,2,fail,responder authenticated initiator,1404,1403,0.1,320
+otway_rees,51,2,fail,responder authenticated initiator,1404,1403,0.1,320
+otway_rees,101,2,fail,responder authenticated initiator,1404,1403,0.1,320
+otway_rees,200,2,fail,responder authenticated initiator,1404,1403,0.1,320
+otway_rees,255,2,fail,responder authenticated initiator,1404,1403,0.1,320
+woolam,21,2,fail,responder authenticated initiator,1404,1403,0.1,320
+woolam,51,2,fail,responder authenticated initiator,1404,1403,0.1,320
+woolam,101,2,fail,responder authenticated initiator,1404,1403,0.1,320
+woolam,200,2,fail,responder authenticated initiator,1404,1403,0.1,320
+woolam,255,2,fail,responder authenticated initiator,1404,1403,0.1,320

@@ -1,0 +1,46 @@
+model,step,rule
+yahalom_leaky,1,intruder side-channel leak (coarse yahalom session-key reading)
+yahalom_leaky,2,intruder side-channel leak (fine yahalom session-key reading)
+yahalom_leaky,3,A starts Yahalom request to server
+yahalom_leaky,4,intruder intercepts
+yahalom_leaky,5,intruder replays recorded message to server
+yahalom_leaky,6,Server responds with package to initiator
+yahalom_leaky,7,intruder intercepts
+yahalom_leaky,8,intruder replays recorded message to initiator
+yahalom_leaky,9,Initiator processes server package and sends ticket
+yahalom_leaky,10,intruder intercepts
+yahalom_leaky,11,intruder replays recorded message to responder
+yahalom_leaky,12,Responder processes ticket and sends challenge
+yahalom_leaky,13,intruder intercepts
+yahalom_leaky,14,intruder forges challenge response after leakage
+yahalom_leaky,15,Responder verifies challenge response
+otway_rees_leaky,1,intruder side-channel leak (coarse otway-rees session-key reading)
+otway_rees_leaky,2,intruder side-channel leak (fine otway-rees session-key reading)
+otway_rees_leaky,3,A starts Otway-Rees request to server
+otway_rees_leaky,4,intruder intercepts
+otway_rees_leaky,5,intruder replays recorded message to server
+otway_rees_leaky,6,Server responds with package to initiator
+otway_rees_leaky,7,intruder intercepts
+otway_rees_leaky,8,intruder replays recorded message to initiator
+otway_rees_leaky,9,Initiator processes server package and sends ticket
+otway_rees_leaky,10,intruder intercepts
+otway_rees_leaky,11,intruder replays recorded message to responder
+otway_rees_leaky,12,Responder processes ticket and sends challenge
+otway_rees_leaky,13,intruder intercepts
+otway_rees_leaky,14,intruder forges challenge response after leakage
+otway_rees_leaky,15,Responder verifies challenge response
+woolam_leaky,1,intruder side-channel leak (coarse woo-lam session-key reading)
+woolam_leaky,2,intruder side-channel leak (fine woo-lam session-key reading)
+woolam_leaky,3,A starts Woo-Lam request to server
+woolam_leaky,4,intruder intercepts
+woolam_leaky,5,intruder replays recorded message to server
+woolam_leaky,6,Server responds with package to initiator
+woolam_leaky,7,intruder intercepts
+woolam_leaky,8,intruder replays recorded message to initiator
+woolam_leaky,9,Initiator processes server package and sends ticket
+woolam_leaky,10,intruder intercepts
+woolam_leaky,11,intruder replays recorded message to responder
+woolam_leaky,12,Responder processes ticket and sends challenge
+woolam_leaky,13,intruder intercepts
+woolam_leaky,14,intruder forges challenge response after leakage
+woolam_leaky,15,Responder verifies challenge response

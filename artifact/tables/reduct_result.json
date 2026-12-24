@@ -1,0 +1,36 @@
+{
+  "input": "sample_dependency.csv",
+  "variables": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+  ],
+  "equations": [
+    "E1",
+    "E2",
+    "E3",
+    "E4"
+  ],
+  "discernibility_set_count": 2,
+  "has_inherent_indistinguishable_equations": false,
+  "num_reducts": 2,
+  "reducts": [
+    [
+      "A",
+      "B"
+    ],
+    [
+      "A",
+      "E"
+    ]
+  ],
+  "core_attributes": [
+    "A"
+  ],
+  "redundant_variables": [
+    "C",
+    "D"
+  ]
+}

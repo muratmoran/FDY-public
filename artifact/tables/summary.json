@@ -1,0 +1,1025 @@
+{
+  "generated_at_utc": "2026-02-11T02:20:22.270231+00:00",
+  "baselines": [
+    {
+      "model": "nspk_unfixed",
+      "status": "fail",
+      "invariant": "responder correctly authenticated",
+      "states": 78,
+      "rules": 77,
+      "runtime_s": 0.1,
+      "state_bits": 192,
+      "repeats": 1,
+      "states_min": 78,
+      "states_max": 78
+    },
+    {
+      "model": "nsl_safe",
+      "status": "pass",
+      "invariant": "",
+      "states": 4528877,
+      "rules": 4546622,
+      "runtime_s": 0.39,
+      "state_bits": 192,
+      "repeats": 3,
+      "states_min": 3646059,
+      "states_max": 4670315
+    },
+    {
+      "model": "nsl_leaky",
+      "status": "fail",
+      "invariant": "responder correctly authenticated",
+      "states": 403,
+      "rules": 402,
+      "runtime_s": 0.1,
+      "state_bits": 272,
+      "repeats": 1,
+      "states_min": 403,
+      "states_max": 403
+    }
+  ],
+  "nssk_baselines": [
+    {
+      "model": "nssk_safe",
+      "status": "pass",
+      "invariant": "",
+      "states": 36,
+      "rules": 35,
+      "runtime_s": 0.1,
+      "state_bits": 240
+    },
+    {
+      "model": "nssk_leaky",
+      "status": "fail",
+      "invariant": "responder authenticated initiator",
+      "states": 1404,
+      "rules": 1403,
+      "runtime_s": 0.1,
+      "state_bits": 320
+    }
+  ],
+  "family_expansion": [
+    {
+      "family": "yahalom",
+      "variant": "safe",
+      "model": "yahalom_safe",
+      "status": "pass",
+      "invariant": "",
+      "states": 36,
+      "rules": 35,
+      "runtime_s": 0.1,
+      "state_bits": 240
+    },
+    {
+      "family": "yahalom",
+      "variant": "leaky",
+      "model": "yahalom_leaky",
+      "status": "fail",
+      "invariant": "responder authenticated initiator",
+      "states": 1404,
+      "rules": 1403,
+      "runtime_s": 0.1,
+      "state_bits": 320
+    },
+    {
+      "family": "otway_rees",
+      "variant": "safe",
+      "model": "otway_rees_safe",
+      "status": "pass",
+      "invariant": "",
+      "states": 36,
+      "rules": 35,
+      "runtime_s": 0.1,
+      "state_bits": 240
+    },
+    {
+      "family": "otway_rees",
+      "variant": "leaky",
+      "model": "otway_rees_leaky",
+      "status": "fail",
+      "invariant": "responder authenticated initiator",
+      "states": 1404,
+      "rules": 1403,
+      "runtime_s": 0.1,
+      "state_bits": 320
+    },
+    {
+      "family": "woolam",
+      "variant": "safe",
+      "model": "woolam_safe",
+      "status": "pass",
+      "invariant": "",
+      "states": 36,
+      "rules": 35,
+      "runtime_s": 0.1,
+      "state_bits": 240
+    },
+    {
+      "family": "woolam",
+      "variant": "leaky",
+      "model": "woolam_leaky",
+      "status": "fail",
+      "invariant": "responder authenticated initiator",
+      "states": 1404,
+      "rules": 1403,
+      "runtime_s": 0.1,
+      "state_bits": 320
+    }
+  ],
+  "family_leaky_trace_summary": [
+    {
+      "model": "yahalom_leaky",
+      "status": "fail",
+      "invariant": "responder authenticated initiator",
+      "trace_steps": 15,
+      "first_rule": "intruder side-channel leak (coarse yahalom session-key reading)",
+      "last_rule": "Responder verifies challenge response"
+    },
+    {
+      "model": "otway_rees_leaky",
+      "status": "fail",
+      "invariant": "responder authenticated initiator",
+      "trace_steps": 15,
+      "first_rule": "intruder side-channel leak (coarse otway-rees session-key reading)",
+      "last_rule": "Responder verifies challenge response"
+    },
+    {
+      "model": "woolam_leaky",
+      "status": "fail",
+      "invariant": "responder authenticated initiator",
+      "trace_steps": 15,
+      "first_rule": "intruder side-channel leak (coarse woo-lam session-key reading)",
+      "last_rule": "Responder verifies challenge response"
+    }
+  ],
+  "safe_repeatability": [
+    {
+      "model": "nsl_safe",
+      "status": "pass",
+      "states_median": 5062808,
+      "states_min": 4887552,
+      "states_max": 5271401,
+      "rules_median": 5088243,
+      "runtime_s_median": 0.45,
+      "state_bits": 192,
+      "repeats": 3
+    },
+    {
+      "model": "nssk_safe",
+      "status": "pass",
+      "states_median": 36,
+      "states_min": 36,
+      "states_max": 36,
+      "rules_median": 35,
+      "runtime_s_median": 0.1,
+      "state_bits": 240,
+      "repeats": 3
+    },
+    {
+      "model": "yahalom_safe",
+      "status": "pass",
+      "states_median": 36,
+      "states_min": 36,
+      "states_max": 36,
+      "rules_median": 35,
+      "runtime_s_median": 0.1,
+      "state_bits": 240,
+      "repeats": 3
+    },
+    {
+      "model": "otway_rees_safe",
+      "status": "pass",
+      "states_median": 36,
+      "states_min": 36,
+      "states_max": 36,
+      "rules_median": 35,
+      "runtime_s_median": 0.1,
+      "state_bits": 240,
+      "repeats": 3
+    },
+    {
+      "model": "woolam_safe",
+      "status": "pass",
+      "states_median": 36,
+      "states_min": 36,
+      "states_max": 36,
+      "rules_median": 35,
+      "runtime_s_median": 0.1,
+      "state_bits": 240,
+      "repeats": 3
+    }
+  ],
+  "family_ablation_discretization": [
+    {
+      "family": "yahalom",
+      "levels": 21,
+      "sigma_decimals": 2,
+      "status": "fail",
+      "invariant": "responder authenticated initiator",
+      "states": 1404,
+      "rules": 1403,
+      "runtime_s": 0.1,
+      "state_bits": 320
+    },
+    {
+      "family": "yahalom",
+      "levels": 51,
+      "sigma_decimals": 2,
+      "status": "fail",
+      "invariant": "responder authenticated initiator",
+      "states": 1404,
+      "rules": 1403,
+      "runtime_s": 0.1,
+      "state_bits": 320
+    },
+    {
+      "family": "yahalom",
+      "levels": 101,
+      "sigma_decimals": 2,
+      "status": "fail",
+      "invariant": "responder authenticated initiator",
+      "states": 1404,
+      "rules": 1403,
+      "runtime_s": 0.1,
+      "state_bits": 320
+    },
+    {
+      "family": "yahalom",
+      "levels": 200,
+      "sigma_decimals": 2,
+      "status": "fail",
+      "invariant": "responder authenticated initiator",
+      "states": 1404,
+      "rules": 1403,
+      "runtime_s": 0.1,
+      "state_bits": 320
+    },
+    {
+      "family": "yahalom",
+      "levels": 255,
+      "sigma_decimals": 2,
+      "status": "fail",
+      "invariant": "responder authenticated initiator",
+      "states": 1404,
+      "rules": 1403,
+      "runtime_s": 0.1,
+      "state_bits": 320
+    },
+    {
+      "family": "otway_rees",
+      "levels": 21,
+      "sigma_decimals": 2,
+      "status": "fail",
+      "invariant": "responder authenticated initiator",
+      "states": 1404,
+      "rules": 1403,
+      "runtime_s": 0.1,
+      "state_bits": 320
+    },
+    {
+      "family": "otway_rees",
+      "levels": 51,
+      "sigma_decimals": 2,
+      "status": "fail",
+      "invariant": "responder authenticated initiator",
+      "states": 1404,
+      "rules": 1403,
+      "runtime_s": 0.1,
+      "state_bits": 320
+    },
+    {
+      "family": "otway_rees",
+      "levels": 101,
+      "sigma_decimals": 2,
+      "status": "fail",
+      "invariant": "responder authenticated initiator",
+      "states": 1404,
+      "rules": 1403,
+      "runtime_s": 0.1,
+      "state_bits": 320
+    },
+    {
+      "family": "otway_rees",
+      "levels": 200,
+      "sigma_decimals": 2,
+      "status": "fail",
+      "invariant": "responder authenticated initiator",
+      "states": 1404,
+      "rules": 1403,
+      "runtime_s": 0.1,
+      "state_bits": 320
+    },
+    {
+      "family": "otway_rees",
+      "levels": 255,
+      "sigma_decimals": 2,
+      "status": "fail",
+      "invariant": "responder authenticated initiator",
+      "states": 1404,
+      "rules": 1403,
+      "runtime_s": 0.1,
+      "state_bits": 320
+    },
+    {
+      "family": "woolam",
+      "levels": 21,
+      "sigma_decimals": 2,
+      "status": "fail",
+      "invariant": "responder authenticated initiator",
+      "states": 1404,
+      "rules": 1403,
+      "runtime_s": 0.1,
+      "state_bits": 320
+    },
+    {
+      "family": "woolam",
+      "levels": 51,
+      "sigma_decimals": 2,
+      "status": "fail",
+      "invariant": "responder authenticated initiator",
+      "states": 1404,
+      "rules": 1403,
+      "runtime_s": 0.1,
+      "state_bits": 320
+    },
+    {
+      "family": "woolam",
+      "levels": 101,
+      "sigma_decimals": 2,
+      "status": "fail",
+      "invariant": "responder authenticated initiator",
+      "states": 1404,
+      "rules": 1403,
+      "runtime_s": 0.1,
+      "state_bits": 320
+    },
+    {
+      "family": "woolam",
+      "levels": 200,
+      "sigma_decimals": 2,
+      "status": "fail",
+      "invariant": "responder authenticated initiator",
+      "states": 1404,
+      "rules": 1403,
+      "runtime_s": 0.1,
+      "state_bits": 320
+    },
+    {
+      "family": "woolam",
+      "levels": 255,
+      "sigma_decimals": 2,
+      "status": "fail",
+      "invariant": "responder authenticated initiator",
+      "states": 1404,
+      "rules": 1403,
+      "runtime_s": 0.1,
+      "state_bits": 320
+    }
+  ],
+  "family_ablation_sigma": [
+    {
+      "family": "yahalom",
+      "sigma_decimals": 2,
+      "status": "fail",
+      "invariant": "responder authenticated initiator",
+      "states": 1404,
+      "rules": 1403,
+      "runtime_s": 0.1,
+      "state_bits": 320
+    },
+    {
+      "family": "yahalom",
+      "sigma_decimals": 4,
+      "status": "fail",
+      "invariant": "responder authenticated initiator",
+      "states": 1404,
+      "rules": 1403,
+      "runtime_s": 0.1,
+      "state_bits": 320
+    },
+    {
+      "family": "otway_rees",
+      "sigma_decimals": 2,
+      "status": "fail",
+      "invariant": "responder authenticated initiator",
+      "states": 1404,
+      "rules": 1403,
+      "runtime_s": 0.1,
+      "state_bits": 320
+    },
+    {
+      "family": "otway_rees",
+      "sigma_decimals": 4,
+      "status": "fail",
+      "invariant": "responder authenticated initiator",
+      "states": 1404,
+      "rules": 1403,
+      "runtime_s": 0.1,
+      "state_bits": 320
+    },
+    {
+      "family": "woolam",
+      "sigma_decimals": 2,
+      "status": "fail",
+      "invariant": "responder authenticated initiator",
+      "states": 1404,
+      "rules": 1403,
+      "runtime_s": 0.1,
+      "state_bits": 320
+    },
+    {
+      "family": "woolam",
+      "sigma_decimals": 4,
+      "status": "fail",
+      "invariant": "responder authenticated initiator",
+      "states": 1404,
+      "rules": 1403,
+      "runtime_s": 0.1,
+      "state_bits": 320
+    }
+  ],
+  "ablation_discretization": [
+    {
+      "levels": 21,
+      "precision_decimals": 2,
+      "status": "fail",
+      "invariant": "responder correctly authenticated",
+      "states": 403,
+      "rules": 402,
+      "runtime_s": 0.1,
+      "leak2_hartley_drop_bits": 2.80735,
+      "leak2_entropy_after": 0.540886,
+      "leak2_support_after": 13
+    },
+    {
+      "levels": 51,
+      "precision_decimals": 2,
+      "status": "fail",
+      "invariant": "responder correctly authenticated",
+      "states": 403,
+      "rules": 402,
+      "runtime_s": 0.1,
+      "leak2_hartley_drop_bits": 2.80735,
+      "leak2_entropy_after": 0.545239,
+      "leak2_support_after": 13
+    },
+    {
+      "levels": 101,
+      "precision_decimals": 2,
+      "status": "fail",
+      "invariant": "responder correctly authenticated",
+      "states": 403,
+      "rules": 402,
+      "runtime_s": 0.1,
+      "leak2_hartley_drop_bits": 2.80735,
+      "leak2_entropy_after": 0.543931,
+      "leak2_support_after": 13
+    },
+    {
+      "levels": 200,
+      "precision_decimals": 2,
+      "status": "fail",
+      "invariant": "responder correctly authenticated",
+      "states": 403,
+      "rules": 402,
+      "runtime_s": 0.1,
+      "leak2_hartley_drop_bits": 2.80735,
+      "leak2_entropy_after": 0.544374,
+      "leak2_support_after": 13
+    },
+    {
+      "levels": 255,
+      "precision_decimals": 2,
+      "status": "fail",
+      "invariant": "responder correctly authenticated",
+      "states": 403,
+      "rules": 402,
+      "runtime_s": 0.1,
+      "leak2_hartley_drop_bits": 2.80735,
+      "leak2_entropy_after": 0.544386,
+      "leak2_support_after": 13
+    }
+  ],
+  "ablation_precision": [
+    {
+      "sigma_decimals": 2,
+      "model": "nsl_leaky_real4_2",
+      "status": "fail",
+      "invariant": "responder correctly authenticated",
+      "states": 403,
+      "rules": 402,
+      "runtime_s": 0.1,
+      "leak2_hartley_drop_bits": 2.80735,
+      "leak2_entropy_after": 0.543931,
+      "leak2_support_after": 13
+    },
+    {
+      "sigma_decimals": 4,
+      "model": "nsl_leaky_real4_4",
+      "status": "fail",
+      "invariant": "responder correctly authenticated",
+      "states": 403,
+      "rules": 402,
+      "runtime_s": 0.1,
+      "leak2_hartley_drop_bits": 2.80735,
+      "leak2_entropy_after": 0.543931,
+      "leak2_support_after": 13
+    }
+  ],
+  "nssk_ablation_discretization": [
+    {
+      "levels": 21,
+      "precision_decimals": 2,
+      "status": "fail",
+      "invariant": "responder authenticated initiator",
+      "states": 1404,
+      "rules": 1403,
+      "runtime_s": 0.1,
+      "state_bits": 320
+    },
+    {
+      "levels": 51,
+      "precision_decimals": 2,
+      "status": "fail",
+      "invariant": "responder authenticated initiator",
+      "states": 1404,
+      "rules": 1403,
+      "runtime_s": 0.1,
+      "state_bits": 320
+    },
+    {
+      "levels": 101,
+      "precision_decimals": 2,
+      "status": "fail",
+      "invariant": "responder authenticated initiator",
+      "states": 1404,
+      "rules": 1403,
+      "runtime_s": 0.1,
+      "state_bits": 320
+    },
+    {
+      "levels": 200,
+      "precision_decimals": 2,
+      "status": "fail",
+      "invariant": "responder authenticated initiator",
+      "states": 1404,
+      "rules": 1403,
+      "runtime_s": 0.1,
+      "state_bits": 320
+    },
+    {
+      "levels": 255,
+      "precision_decimals": 2,
+      "status": "fail",
+      "invariant": "responder authenticated initiator",
+      "states": 1404,
+      "rules": 1403,
+      "runtime_s": 0.1,
+      "state_bits": 320
+    }
+  ],
+  "nssk_ablation_precision": [
+    {
+      "model": "nssk_leaky_real4_2",
+      "sigma_decimals": 2,
+      "status": "fail",
+      "invariant": "responder authenticated initiator",
+      "states": 1404,
+      "rules": 1403,
+      "runtime_s": 0.1,
+      "state_bits": 320
+    },
+    {
+      "model": "nssk_leaky_real4_4",
+      "sigma_decimals": 4,
+      "status": "fail",
+      "invariant": "responder authenticated initiator",
+      "states": 1404,
+      "rules": 1403,
+      "runtime_s": 0.1,
+      "state_bits": 320
+    }
+  ],
+  "leak_boundary_sensitivity": [
+    {
+      "noise_sigma": 1.0,
+      "leak1_support": 91,
+      "leak2_support": 5,
+      "leak2_entropy_after": 0.25582,
+      "hartley_drop_bits": 4.185867,
+      "one_bit_policy": 1,
+      "th_ge_0_5": 1,
+      "th_ge_1_0": 1,
+      "th_ge_1_5": 1,
+      "th_ge_2_0": 1
+    },
+    {
+      "noise_sigma": 2.0,
+      "leak1_support": 91,
+      "leak2_support": 7,
+      "leak2_entropy_after": 0.378873,
+      "hartley_drop_bits": 3.70044,
+      "one_bit_policy": 1,
+      "th_ge_0_5": 1,
+      "th_ge_1_0": 1,
+      "th_ge_1_5": 1,
+      "th_ge_2_0": 1
+    },
+    {
+      "noise_sigma": 3.0,
+      "leak1_support": 91,
+      "leak2_support": 9,
+      "leak2_entropy_after": 0.451175,
+      "hartley_drop_bits": 3.33787,
+      "one_bit_policy": 1,
+      "th_ge_0_5": 1,
+      "th_ge_1_0": 1,
+      "th_ge_1_5": 1,
+      "th_ge_2_0": 1
+    },
+    {
+      "noise_sigma": 4.0,
+      "leak1_support": 91,
+      "leak2_support": 11,
+      "leak2_entropy_after": 0.502373,
+      "hartley_drop_bits": 3.048363,
+      "one_bit_policy": 1,
+      "th_ge_0_5": 1,
+      "th_ge_1_0": 1,
+      "th_ge_1_5": 1,
+      "th_ge_2_0": 1
+    },
+    {
+      "noise_sigma": 5.0,
+      "leak1_support": 91,
+      "leak2_support": 13,
+      "leak2_entropy_after": 0.543931,
+      "hartley_drop_bits": 2.807355,
+      "one_bit_policy": 1,
+      "th_ge_0_5": 1,
+      "th_ge_1_0": 1,
+      "th_ge_1_5": 1,
+      "th_ge_2_0": 1
+    },
+    {
+      "noise_sigma": 6.0,
+      "leak1_support": 91,
+      "leak2_support": 15,
+      "leak2_entropy_after": 0.576577,
+      "hartley_drop_bits": 2.600904,
+      "one_bit_policy": 1,
+      "th_ge_0_5": 1,
+      "th_ge_1_0": 1,
+      "th_ge_1_5": 1,
+      "th_ge_2_0": 1
+    },
+    {
+      "noise_sigma": 8.0,
+      "leak1_support": 91,
+      "leak2_support": 21,
+      "leak2_entropy_after": 0.625458,
+      "hartley_drop_bits": 2.115477,
+      "one_bit_policy": 1,
+      "th_ge_0_5": 1,
+      "th_ge_1_0": 1,
+      "th_ge_1_5": 1,
+      "th_ge_2_0": 1
+    },
+    {
+      "noise_sigma": 10.0,
+      "leak1_support": 91,
+      "leak2_support": 25,
+      "leak2_entropy_after": 0.664996,
+      "hartley_drop_bits": 1.863938,
+      "one_bit_policy": 1,
+      "th_ge_0_5": 1,
+      "th_ge_1_0": 1,
+      "th_ge_1_5": 1,
+      "th_ge_2_0": 0
+    },
+    {
+      "noise_sigma": 12.0,
+      "leak1_support": 91,
+      "leak2_support": 29,
+      "leak2_entropy_after": 0.694816,
+      "hartley_drop_bits": 1.649814,
+      "one_bit_policy": 1,
+      "th_ge_0_5": 1,
+      "th_ge_1_0": 1,
+      "th_ge_1_5": 1,
+      "th_ge_2_0": 0
+    },
+    {
+      "noise_sigma": 15.0,
+      "leak1_support": 91,
+      "leak2_support": 35,
+      "leak2_entropy_after": 0.729971,
+      "hartley_drop_bits": 1.378512,
+      "one_bit_policy": 1,
+      "th_ge_0_5": 1,
+      "th_ge_1_0": 1,
+      "th_ge_1_5": 0,
+      "th_ge_2_0": 0
+    },
+    {
+      "noise_sigma": 20.0,
+      "leak1_support": 91,
+      "leak2_support": 43,
+      "leak2_entropy_after": 0.773353,
+      "hartley_drop_bits": 1.08153,
+      "one_bit_policy": 1,
+      "th_ge_0_5": 1,
+      "th_ge_1_0": 1,
+      "th_ge_1_5": 0,
+      "th_ge_2_0": 0
+    },
+    {
+      "noise_sigma": 25.0,
+      "leak1_support": 91,
+      "leak2_support": 51,
+      "leak2_entropy_after": 0.802703,
+      "hartley_drop_bits": 0.835369,
+      "one_bit_policy": 0,
+      "th_ge_0_5": 1,
+      "th_ge_1_0": 0,
+      "th_ge_1_5": 0,
+      "th_ge_2_0": 0
+    },
+    {
+      "noise_sigma": 30.0,
+      "leak1_support": 91,
+      "leak2_support": 57,
+      "leak2_entropy_after": 0.824133,
+      "hartley_drop_bits": 0.674905,
+      "one_bit_policy": 0,
+      "th_ge_0_5": 1,
+      "th_ge_1_0": 0,
+      "th_ge_1_5": 0,
+      "th_ge_2_0": 0
+    },
+    {
+      "noise_sigma": 35.0,
+      "leak1_support": 91,
+      "leak2_support": 63,
+      "leak2_entropy_after": 0.840411,
+      "hartley_drop_bits": 0.530515,
+      "one_bit_policy": 0,
+      "th_ge_0_5": 1,
+      "th_ge_1_0": 0,
+      "th_ge_1_5": 0,
+      "th_ge_2_0": 0
+    },
+    {
+      "noise_sigma": 40.0,
+      "leak1_support": 91,
+      "leak2_support": 67,
+      "leak2_entropy_after": 0.852806,
+      "hartley_drop_bits": 0.441705,
+      "one_bit_policy": 0,
+      "th_ge_0_5": 0,
+      "th_ge_1_0": 0,
+      "th_ge_1_5": 0,
+      "th_ge_2_0": 0
+    },
+    {
+      "noise_sigma": 50.0,
+      "leak1_support": 91,
+      "leak2_support": 73,
+      "leak2_entropy_after": 0.86954,
+      "hartley_drop_bits": 0.31797,
+      "one_bit_policy": 0,
+      "th_ge_0_5": 0,
+      "th_ge_1_0": 0,
+      "th_ge_1_5": 0,
+      "th_ge_2_0": 0
+    },
+    {
+      "noise_sigma": 60.0,
+      "leak1_support": 91,
+      "leak2_support": 77,
+      "leak2_entropy_after": 0.880172,
+      "hartley_drop_bits": 0.241008,
+      "one_bit_policy": 0,
+      "th_ge_0_5": 0,
+      "th_ge_1_0": 0,
+      "th_ge_1_5": 0,
+      "th_ge_2_0": 0
+    }
+  ],
+  "trace_step_count": 9,
+  "trace_first_10_steps": [
+    {
+      "step": 1,
+      "rule": "intruder side-channel leak (coarse)",
+      "init_state": "I_SLEEP",
+      "resp_state": "R_SLEEP",
+      "leak_phase": "LP_COARSE_DONE",
+      "key_mean": "128.00",
+      "key_sigma": "37.95",
+      "leak_one_bit": "true"
+    },
+    {
+      "step": 2,
+      "rule": "intruder side-channel leak (fine)",
+      "init_state": "I_SLEEP",
+      "resp_state": "R_SLEEP",
+      "leak_phase": "LP_FINE_DONE",
+      "key_mean": "129.00",
+      "key_sigma": "4.96",
+      "leak_one_bit": "true"
+    },
+    {
+      "step": 3,
+      "rule": "initiator starts protocol with responder (step 3)",
+      "init_state": "I_WAIT",
+      "resp_state": "R_SLEEP",
+      "leak_phase": "LP_FINE_DONE",
+      "key_mean": "129.00",
+      "key_sigma": "4.96",
+      "leak_one_bit": "true"
+    },
+    {
+      "step": 4,
+      "rule": "intruder intercepts",
+      "init_state": "I_WAIT",
+      "resp_state": "R_SLEEP",
+      "leak_phase": "LP_FINE_DONE",
+      "key_mean": "129.00",
+      "key_sigma": "4.96",
+      "leak_one_bit": "true"
+    },
+    {
+      "step": 5,
+      "rule": "intruder replays recorded message to responder",
+      "init_state": "I_WAIT",
+      "resp_state": "R_SLEEP",
+      "leak_phase": "LP_FINE_DONE",
+      "key_mean": "129.00",
+      "key_sigma": "4.96",
+      "leak_one_bit": "true"
+    },
+    {
+      "step": 6,
+      "rule": "responder reacts to initiator nonce (steps 3/6)",
+      "init_state": "I_WAIT",
+      "resp_state": "R_WAIT",
+      "leak_phase": "LP_FINE_DONE",
+      "key_mean": "129.00",
+      "key_sigma": "4.96",
+      "leak_one_bit": "true"
+    },
+    {
+      "step": 7,
+      "rule": "intruder intercepts",
+      "init_state": "I_WAIT",
+      "resp_state": "R_WAIT",
+      "leak_phase": "LP_FINE_DONE",
+      "key_mean": "129.00",
+      "key_sigma": "4.96",
+      "leak_one_bit": "true"
+    },
+    {
+      "step": 8,
+      "rule": "intruder forges {Nb}Kb after key leakage",
+      "init_state": "I_WAIT",
+      "resp_state": "R_WAIT",
+      "leak_phase": "LP_FINE_DONE",
+      "key_mean": "129.00",
+      "key_sigma": "4.96",
+      "leak_one_bit": "true"
+    },
+    {
+      "step": 9,
+      "rule": "responder reacts to own nonce (step 7)",
+      "init_state": "I_WAIT",
+      "resp_state": "R_COMMIT",
+      "leak_phase": "LP_FINE_DONE",
+      "key_mean": "129.00",
+      "key_sigma": "4.96",
+      "leak_one_bit": "true"
+    }
+  ],
+  "nssk_trace_step_count": 15,
+  "nssk_trace_first_10_steps": [
+    {
+      "step": 1,
+      "rule": "intruder side-channel leak (coarse session-key reading)",
+      "a_state": "IA_SLEEP",
+      "b_state": "RB_SLEEP",
+      "leak_phase": "LP_COARSE_DONE",
+      "session_mean": "128.00",
+      "session_sigma": "37.95",
+      "leak_one_bit": "true"
+    },
+    {
+      "step": 2,
+      "rule": "intruder side-channel leak (fine session-key reading)",
+      "a_state": "IA_SLEEP",
+      "b_state": "RB_SLEEP",
+      "leak_phase": "LP_FINE_DONE",
+      "session_mean": "129.00",
+      "session_sigma": "4.96",
+      "leak_one_bit": "true"
+    },
+    {
+      "step": 3,
+      "rule": "A starts NSSK request to server",
+      "a_state": "IA_WAIT_PKG",
+      "b_state": "RB_SLEEP",
+      "leak_phase": "LP_FINE_DONE",
+      "session_mean": "129.00",
+      "session_sigma": "4.96",
+      "leak_one_bit": "true"
+    },
+    {
+      "step": 4,
+      "rule": "intruder intercepts",
+      "a_state": "IA_WAIT_PKG",
+      "b_state": "RB_SLEEP",
+      "leak_phase": "LP_FINE_DONE",
+      "session_mean": "129.00",
+      "session_sigma": "4.96",
+      "leak_one_bit": "true"
+    },
+    {
+      "step": 5,
+      "rule": "intruder replays recorded message to server",
+      "a_state": "IA_WAIT_PKG",
+      "b_state": "RB_SLEEP",
+      "leak_phase": "LP_FINE_DONE",
+      "session_mean": "129.00",
+      "session_sigma": "4.96",
+      "leak_one_bit": "true"
+    },
+    {
+      "step": 6,
+      "rule": "Server responds with package to initiator",
+      "a_state": "IA_WAIT_PKG",
+      "b_state": "RB_SLEEP",
+      "leak_phase": "LP_FINE_DONE",
+      "session_mean": "129.00",
+      "session_sigma": "4.96",
+      "leak_one_bit": "true"
+    },
+    {
+      "step": 7,
+      "rule": "intruder intercepts",
+      "a_state": "IA_WAIT_PKG",
+      "b_state": "RB_SLEEP",
+      "leak_phase": "LP_FINE_DONE",
+      "session_mean": "129.00",
+      "session_sigma": "4.96",
+      "leak_one_bit": "true"
+    },
+    {
+      "step": 8,
+      "rule": "intruder replays recorded message to initiator",
+      "a_state": "IA_WAIT_PKG",
+      "b_state": "RB_SLEEP",
+      "leak_phase": "LP_FINE_DONE",
+      "session_mean": "129.00",
+      "session_sigma": "4.96",
+      "leak_one_bit": "true"
+    },
+    {
+      "step": 9,
+      "rule": "Initiator processes server package and sends ticket",
+      "a_state": "IA_WAIT_CHAL",
+      "b_state": "RB_SLEEP",
+      "leak_phase": "LP_FINE_DONE",
+      "session_mean": "129.00",
+      "session_sigma": "4.96",
+      "leak_one_bit": "true"
+    },
+    {
+      "step": 10,
+      "rule": "intruder intercepts",
+      "a_state": "IA_WAIT_CHAL",
+      "b_state": "RB_SLEEP",
+      "leak_phase": "LP_FINE_DONE",
+      "session_mean": "129.00",
+      "session_sigma": "4.96",
+      "leak_one_bit": "true"
+    }
+  ],
+  "state_explosion_tradeoff": {
+    "context_attributes_total": 5,
+    "minimum_reduct_size": 2,
+    "redundant_attributes_pruned": 2,
+    "context_reduction_pct": 40.0,
+    "full_model": "nsl_safe_fullctx",
+    "full_states": 13067693,
+    "full_rules": 14446084,
+    "full_runtime_s": 2.34,
+    "full_states_min": 12982210,
+    "full_states_max": 13069604,
+    "pruned_model": "nsl_safe",
+    "pruned_states": 5845349,
+    "pruned_rules": 5885853,
+    "pruned_runtime_s": 0.54,
+    "pruned_states_min": 4833472,
+    "pruned_states_max": 5929152,
+    "repeats": 3,
+    "state_reduction_pct": 55.27
+  }
+}

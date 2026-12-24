@@ -1,0 +1,21 @@
+artifact,primary_command
+protocol_baselines.csv,"./ns_fuzzy_auth_nspk_verifier -ndl -pn -pr -m512; ./ns_fuzzy_auth_safe_verifier -ndl -pn -pr -m512 (x3, median); ./ns_fuzzy_auth_verifier -ndl -pn -pr -m512"
+ablation_discretization.csv,"custom g++ builds with -DFDY_MEMBERSHIP_LEVELS in {21,51,101,200,255}; run verifier + fuzzy/test_fuzzy"
+ablation_precision.csv,"custom g++ builds with -DFDY_SIGMA_DECIMALS in {2,4}; run ns_fuzzy_auth(.m) and ns_fuzzy_auth_p44.m + fuzzy/test_fuzzy"
+leak_boundary_sensitivity.csv,"custom g++ build of fuzzy/sweep_leak_boundary.cpp (levels=101, sigma decimals=2); run binary to sweep second-leak noise and threshold outcomes"
+nsl_leaky_trace_steps.csv,./ns_fuzzy_auth_verifier -ndl -pn -tv -tf
+nssk_family_results.csv,./nssk_fuzzy_auth_safe_verifier -ndl -pn -pr -m512; ./nssk_fuzzy_auth_verifier -ndl -pn -pr -m512
+protocol_family_expansion.csv,./yahalom_fuzzy_auth_safe_verifier -ndl -pn -pr -m512; ./yahalom_fuzzy_auth_verifier -ndl -pn -pr -m512; ./otway_rees_fuzzy_auth_safe_verifier -ndl -pn -pr -m512; ./otway_rees_fuzzy_auth_verifier -ndl -pn -pr -m512; ./woolam_fuzzy_auth_safe_verifier -ndl -pn -pr -m512; ./woolam_fuzzy_auth_verifier -ndl -pn -pr -m512
+protocol_family_leaky_trace_summary.csv,./yahalom_fuzzy_auth_verifier -ndl -pn -tv -tf -m512; ./otway_rees_fuzzy_auth_verifier -ndl -pn -tv -tf -m512; ./woolam_fuzzy_auth_verifier -ndl -pn -tv -tf -m512
+protocol_family_leaky_trace_steps.csv,./yahalom_fuzzy_auth_verifier -ndl -pn -tv -tf -m512; ./otway_rees_fuzzy_auth_verifier -ndl -pn -tv -tf -m512; ./woolam_fuzzy_auth_verifier -ndl -pn -tv -tf -m512
+family_ablation_discretization.csv,"custom g++ builds for yahalom/otway_rees/woolam with -DFDY_MEMBERSHIP_LEVELS in {21,51,101,200,255}; run leaky verifiers"
+family_ablation_sigma.csv,"custom g++ builds for yahalom/otway_rees/woolam with -DFDY_SIGMA_DECIMALS in {2,4}; run leaky verifiers"
+safe_repeatability.csv,run safe verifiers (nsl/nssk/yahalom/otway_rees/woolam) 3 times each with -ndl -pn -pr -m512
+nssk_ablation_discretization.csv,"custom g++ builds with -DFDY_MEMBERSHIP_LEVELS in {21,51,101,200,255}; run nssk_fuzzy_auth.m verifier"
+nssk_ablation_precision.csv,"custom g++ builds with -DFDY_SIGMA_DECIMALS in {2,4}; run nssk_fuzzy_auth.m and nssk_fuzzy_auth_p44.m verifiers"
+nssk_leaky_trace_steps.csv,./nssk_fuzzy_auth_verifier -ndl -pn -tv -tf -m512
+state_explosion_tradeoff.csv,./ns_fuzzy_auth_safe_verifier -ndl -pn -pr -m512 (x3) and ./ns_fuzzy_auth_safe_fullctx_verifier -ndl -pn -pr -m512 (x3)
+nsl_dependency_reduct.json,python3 tools/build_nsl_dependency_matrix.py --model ex/secur/ns_fuzzy_auth_safe_fullctx.m --output tools/nsl_dependency.csv; python3 tools/reduct_concept_lattice.py --input tools/nsl_dependency.csv --output artifact/tables/nsl_dependency_reduct.json
+protocol_boundary_noise_sweep.csv,python3 artifact/run_protocol_boundary_sweep.py
+protocol_boundary_repeatability.csv,python3 artifact/run_protocol_boundary_sweep.py
+nsl_queue_ratio_sensitivity.csv,python3 artifact/run_protocol_boundary_sweep.py

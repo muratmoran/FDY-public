@@ -1,0 +1,10 @@
+step,rule,init_state,resp_state,leak_phase,key_mean,key_sigma,leak_one_bit
+1,intruder side-channel leak (coarse),I_SLEEP,R_SLEEP,LP_COARSE_DONE,128.00,37.95,true
+2,intruder side-channel leak (fine),I_SLEEP,R_SLEEP,LP_FINE_DONE,129.00,4.96,true
+3,initiator starts protocol with responder (step 3),I_WAIT,R_SLEEP,LP_FINE_DONE,129.00,4.96,true
+4,intruder intercepts,I_WAIT,R_SLEEP,LP_FINE_DONE,129.00,4.96,true
+5,intruder replays recorded message to responder,I_WAIT,R_SLEEP,LP_FINE_DONE,129.00,4.96,true
+6,responder reacts to initiator nonce (steps 3/6),I_WAIT,R_WAIT,LP_FINE_DONE,129.00,4.96,true
+7,intruder intercepts,I_WAIT,R_WAIT,LP_FINE_DONE,129.00,4.96,true
+8,intruder forges {Nb}Kb after key leakage,I_WAIT,R_WAIT,LP_FINE_DONE,129.00,4.96,true
+9,responder reacts to own nonce (step 7),I_WAIT,R_COMMIT,LP_FINE_DONE,129.00,4.96,true

@@ -1,0 +1,6 @@
+levels,precision_decimals,status,invariant,states,rules,runtime_s,state_bits
+21,2,fail,responder authenticated initiator,1404,1403,0.1,320
+51,2,fail,responder authenticated initiator,1404,1403,0.1,320
+101,2,fail,responder authenticated initiator,1404,1403,0.1,320
+200,2,fail,responder authenticated initiator,1404,1403,0.1,320
+255,2,fail,responder authenticated initiator,1404,1403,0.1,320

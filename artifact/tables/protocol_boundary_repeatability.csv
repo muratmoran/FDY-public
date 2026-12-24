@@ -1,0 +1,5 @@
+model,fine_noise,repeats,pass_count,fail_count,resource_exhausted_count,invariant,states_median,states_min,states_max,rules_median,rules_min,rules_max,runtime_median_s,runtime_min_s,runtime_max_s
+nsl,20,10,0,10,0,responder correctly authenticated,403,403,403,402,402,402,0.1,0.1,0.1
+nsl,25,10,10,0,0,,10821414,10820222,10822143,15180511,15177692,15183855,3.45,3.4,3.76
+nssk,20,10,0,10,0,responder authenticated initiator,1404,1404,1404,1403,1403,1403,0.1,0.1,0.1
+nssk,25,10,10,0,0,,2588,2588,2588,2587,2587,2587,0.1,0.1,0.1

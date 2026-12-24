@@ -1,0 +1,4 @@
+model,status,invariant,states,rules,runtime_s,state_bits,repeats,states_min,states_max
+nspk_unfixed,fail,responder correctly authenticated,78,77,0.1,192,1,78,78
+nsl_safe,pass,,4528877,4546622,0.39,192,3,3646059,4670315
+nsl_leaky,fail,responder correctly authenticated,403,402,0.1,272,1,403,403

@@ -1,0 +1,3 @@
+sigma_decimals,model,status,invariant,states,rules,runtime_s,leak2_hartley_drop_bits,leak2_entropy_after,leak2_support_after
+2,nsl_leaky_real4_2,fail,responder correctly authenticated,403,402,0.1,2.80735,0.543931,13
+4,nsl_leaky_real4_4,fail,responder correctly authenticated,403,402,0.1,2.80735,0.543931,13

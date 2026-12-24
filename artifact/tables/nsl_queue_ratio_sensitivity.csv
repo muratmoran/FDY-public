@@ -1,0 +1,6 @@
+model,fine_noise,queue_ratio,status,invariant,states,rules,runtime_s,state_bits,queue_capacity_states
+nsl,25,0.10,resource_exhausted,,-1,-1,-1.0,272,1100149
+nsl,25,0.20,pass,,10821768,15180961,3.47,272,2164809
+nsl,25,0.30,pass,,10649041,14937711,3.36,272,3195662
+nsl,25,0.40,pass,,10481269,14697929,3.29,272,4194306
+nsl,25,0.50,pass,,10321837,14476316,3.22,272,5162229

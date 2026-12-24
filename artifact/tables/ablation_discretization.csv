@@ -1,0 +1,6 @@
+levels,precision_decimals,status,invariant,states,rules,runtime_s,leak2_hartley_drop_bits,leak2_entropy_after,leak2_support_after
+21,2,fail,responder correctly authenticated,403,402,0.1,2.80735,0.540886,13
+51,2,fail,responder correctly authenticated,403,402,0.1,2.80735,0.545239,13
+101,2,fail,responder correctly authenticated,403,402,0.1,2.80735,0.543931,13
+200,2,fail,responder correctly authenticated,403,402,0.1,2.80735,0.544374,13
+255,2,fail,responder correctly authenticated,403,402,0.1,2.80735,0.544386,13

@@ -1,0 +1,4 @@
+model,status,invariant,trace_steps,first_rule,last_rule
+yahalom_leaky,fail,responder authenticated initiator,15,intruder side-channel leak (coarse yahalom session-key reading),Responder verifies challenge response
+otway_rees_leaky,fail,responder authenticated initiator,15,intruder side-channel leak (coarse otway-rees session-key reading),Responder verifies challenge response
+woolam_leaky,fail,responder authenticated initiator,15,intruder side-channel leak (coarse woo-lam session-key reading),Responder verifies challenge response

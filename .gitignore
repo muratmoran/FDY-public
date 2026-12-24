@@ -1,0 +1,29 @@
+# Private research writing and review material (never publish from this tree)
+/ieeetex*
+/references.bib
+/fuzzyDY.png
+/pipe.png
+/validation_plan/
+
+# Editor, operating-system, and Python by-products
+.DS_Store
+.vscode/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Native build output
+*.o
+*.a
+*.dylib
+*.so
+*.exe
+**/mu
+**/mu.x86
+**/*_verifier
+Murphi3.1/fuzzy/test_fuzzy
+Murphi3.1/fuzzy/test_fuzzy_lvl*
+Murphi3.1/fuzzy/sweep_leak_boundary_lvl*
+
+# Raw runs and unpublished/invalid experiment material
+artifact/logs/

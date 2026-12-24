@@ -1,0 +1,7 @@
+family,variant,model,status,invariant,states,rules,runtime_s,state_bits
+yahalom,safe,yahalom_safe,pass,,36,35,0.1,240
+yahalom,leaky,yahalom_leaky,fail,responder authenticated initiator,1404,1403,0.1,320
+otway_rees,safe,otway_rees_safe,pass,,36,35,0.1,240
+otway_rees,leaky,otway_rees_leaky,fail,responder authenticated initiator,1404,1403,0.1,320
+woolam,safe,woolam_safe,pass,,36,35,0.1,240
+woolam,leaky,woolam_leaky,fail,responder authenticated initiator,1404,1403,0.1,320

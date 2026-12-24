@@ -1,0 +1,17 @@
+model,fine_noise,status,invariant,states,rules,runtime_s,state_bits,queue_capacity_states
+nsl,15,fail,responder correctly authenticated,403,402,0.1,272,2164809
+nsl,20,fail,responder correctly authenticated,403,402,0.1,272,2164809
+nsl,21,fail,responder correctly authenticated,403,402,0.1,272,2164809
+nsl,22,pass,,10820050,15179956,3.31,272,2164809
+nsl,24,pass,,10819525,15176513,3.37,272,2164809
+nsl,25,pass,,10821619,15182175,3.43,272,2164809
+nsl,26,pass,,10821919,15184503,3.45,272,2164809
+nsl,30,pass,,10820720,15179274,3.39,272,2164809
+nssk,15,fail,responder authenticated initiator,1404,1403,0.1,320,2164809
+nssk,20,fail,responder authenticated initiator,1404,1403,0.1,320,2164809
+nssk,21,fail,responder authenticated initiator,1404,1403,0.1,320,2164809
+nssk,22,pass,,2588,2587,0.1,320,2164809
+nssk,24,pass,,2588,2587,0.1,320,2164809
+nssk,25,pass,,2588,2587,0.1,320,2164809
+nssk,26,pass,,2588,2587,0.1,320,2164809
+nssk,30,pass,,2588,2587,0.1,320,2164809

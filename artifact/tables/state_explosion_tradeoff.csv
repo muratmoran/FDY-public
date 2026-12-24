@@ -1,0 +1,2 @@
+context_attributes_total,minimum_reduct_size,redundant_attributes_pruned,context_reduction_pct,full_model,full_states,full_rules,full_runtime_s,full_states_min,full_states_max,pruned_model,pruned_states,pruned_rules,pruned_runtime_s,pruned_states_min,pruned_states_max,repeats,state_reduction_pct
+5,2,2,40.0,nsl_safe_fullctx,13067693,14446084,2.34,12982210,13069604,nsl_safe,5845349,5885853,0.54,4833472,5929152,3,55.27

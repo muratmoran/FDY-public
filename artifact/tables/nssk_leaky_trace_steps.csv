@@ -1,0 +1,16 @@
+step,rule,a_state,b_state,leak_phase,session_mean,session_sigma,leak_one_bit
+1,intruder side-channel leak (coarse session-key reading),IA_SLEEP,RB_SLEEP,LP_COARSE_DONE,128.00,37.95,true
+2,intruder side-channel leak (fine session-key reading),IA_SLEEP,RB_SLEEP,LP_FINE_DONE,129.00,4.96,true
+3,A starts NSSK request to server,IA_WAIT_PKG,RB_SLEEP,LP_FINE_DONE,129.00,4.96,true
+4,intruder intercepts,IA_WAIT_PKG,RB_SLEEP,LP_FINE_DONE,129.00,4.96,true
+5,intruder replays recorded message to server,IA_WAIT_PKG,RB_SLEEP,LP_FINE_DONE,129.00,4.96,true
+6,Server responds with package to initiator,IA_WAIT_PKG,RB_SLEEP,LP_FINE_DONE,129.00,4.96,true
+7,intruder intercepts,IA_WAIT_PKG,RB_SLEEP,LP_FINE_DONE,129.00,4.96,true
+8,intruder replays recorded message to initiator,IA_WAIT_PKG,RB_SLEEP,LP_FINE_DONE,129.00,4.96,true
+9,Initiator processes server package and sends ticket,IA_WAIT_CHAL,RB_SLEEP,LP_FINE_DONE,129.00,4.96,true
+10,intruder intercepts,IA_WAIT_CHAL,RB_SLEEP,LP_FINE_DONE,129.00,4.96,true
+11,intruder replays recorded message to responder,IA_WAIT_CHAL,RB_SLEEP,LP_FINE_DONE,129.00,4.96,true
+12,Responder processes ticket and sends challenge,IA_WAIT_CHAL,RB_WAIT_RESP,LP_FINE_DONE,129.00,4.96,true
+13,intruder intercepts,IA_WAIT_CHAL,RB_WAIT_RESP,LP_FINE_DONE,129.00,4.96,true
+14,intruder forges challenge response after leakage,IA_WAIT_CHAL,RB_WAIT_RESP,LP_FINE_DONE,129.00,4.96,true
+15,Responder verifies challenge response,IA_WAIT_CHAL,RB_COMMIT,LP_FINE_DONE,129.00,4.96,true
